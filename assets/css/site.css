@@ -105,8 +105,9 @@
   .hero { position: relative; color: var(--white); background: var(--ink) center center / cover no-repeat;  /* centred, like a Google Sites header image */ }
   .hero .wrap { padding-top: 64px; padding-bottom: 64px; }
   .hero.banner .wrap { padding-top: 84px; padding-bottom: 84px; }
-  .hero p.lead { font-size: 19px; max-width: 46ch; color: #D5DBE0; margin-bottom: 26px; }
+  .hero p.lead { font-size: 19px; max-width: 66ch; text-wrap: pretty; color: #D5DBE0; margin-bottom: 26px; }
   .hero.banner h1 { font-size: clamp(30px, 3.8vw, 44px); }
+  .hero p.lead:last-child { margin-bottom: 0; }
 
   /* buttons — Google Sites buttons: filled or outlined */
   .btns { display: flex; flex-wrap: wrap; gap: 12px; }
