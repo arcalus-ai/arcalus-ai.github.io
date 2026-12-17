@@ -192,7 +192,7 @@
   .form .caption { font-size: 12px; color: var(--slate-dark); margin-top: 14px; }
 
   footer { background: var(--ink); color: #AAB4BC; font-size: 14px; padding: 40px 0 28px; }
-  footer .wrap { display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px; align-items: center; }
+  footer .wrap { display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px; align-items: end; }
   footer .wrap > div > p:last-child { margin-bottom: 0; }
   footer img { height: 92px; margin-bottom: 8px; }
   footer a { color: #DCE3E8; }
